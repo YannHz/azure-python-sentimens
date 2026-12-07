@@ -1,0 +1,31 @@
+# Entorno y secretos locales
+.venv/
+.env
+.env.*
+!.env.example
+models/
+
+# Datos generados por la aplicación
+data/
+tmp/
+
+# Archivos de agentes y skills
+.agents/
+.codex/
+AGENTS.md
+skills-lock.json
+
+# Cachés y archivos del sistema
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
+
+# Configuración local de editores
+.vscode/
+.idea/

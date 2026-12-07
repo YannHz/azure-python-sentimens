@@ -1,0 +1,1 @@
+Lee AGENTS.md, README.md, EstadoDesarrollo.md e InicioRapido.md. Revisa el código actual y continúa desde el punto de reanudación. Primero trabajaremos la recolección, una red a la vez. La propuesta para la pantalla principal la compartiré aparte.

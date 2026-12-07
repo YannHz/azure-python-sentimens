@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comentarios de redes sociales</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>Comentarios de redes sociales</h1>
+    <p>Abre los comentarios de la publicación. Facebook e Instagram permiten extraerlos; X está en fase de diagnóstico.</p>
+    <button id="inspeccionar" type="button">Inspeccionar página</button>
+    <button id="extraer" type="button">Extraer Facebook</button>
+    <button id="extraer-instagram" type="button">Extraer Instagram</button>
+    <button id="extraer-x" type="button">Extraer X</button>
+    <button id="descargar" type="button" disabled>Descargar JSON</button>
+    <p id="estado" role="status">Todavía no se ha inspeccionado la página.</p>
+    <pre id="resultado"></pre>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

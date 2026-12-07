@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Comentarios de redes sociales",
+  "version": "0.6.0",
+  "description": "Extrae comentarios de Facebook e Instagram y respuestas visibles de X desde la pestaña activa.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Inspeccionar comentarios",
+    "default_popup": "popup.html"
+  }
+}
